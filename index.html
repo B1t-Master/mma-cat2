@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Save Our Wildlife</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Save Our Wildlife</h1>
+
+      <button
+        id="videoBtn"
+        class="control-btn"
+        onclick="toggleVideo()"
+        aria-label="Toggle wildlife video playback"
+      >
+        Pause Video
+      </button>
+
+      <div class="video-container">
+        <video id="wildlifeVideo" controls>
+          <source src="wildlife.mp4" type="video/mp4" />
+          Your browser does not support the video tag. You can
+          <a href="wildlife.mp4">download the video here</a> instead.
+        </video>
+      </div>
+
+      <p>
+        Our planet's incredible biodiversity is under threat. From deforestation
+        to climate change, vital habitats are vanishing daily. Join us in our
+        mission to protect endangered species and preserve the natural
+        ecosystems they call home before it's too late.This is for MMA CAT2 🙃
+      </p>
+    </main>
+  </body>
+</html>
